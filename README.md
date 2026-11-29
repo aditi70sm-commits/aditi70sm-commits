@@ -70,3 +70,22 @@ An experimental computer-vision project exploring hand tracking and gesture-base
 <p align="center">
   Thanks for visiting my developer universe! 🌍🚀
 </p>
+
+<h2 align="center">⚡ My Tech Universe</h2>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,java,c,html,css,js,flask,git,github,vscode&theme=dark" />
+</p>
+
+<h2 align="center">📊 GitHub Analytics</h2>
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=aditi70sm-commits&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aditi70sm-commits&layout=compact&theme=tokyonight&hide_border=true" />
+</p>
+
+<h2 align="center">🔥 Contribution Streak</h2>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=aditi70sm-commits&theme=tokyonight&hide_border=true" />
+</p>

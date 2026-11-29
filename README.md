@@ -89,3 +89,8 @@ An experimental computer-vision project exploring hand tracking and gesture-base
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=aditi70sm-commits&theme=tokyonight&hide_border=true" />
 </p>
+<h2 align="center">🐍 My Contribution Journey</h2>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/aditi70sm-commits/aditi70sm-commits/output/github-contribution-grid-snake.svg" />
+</p>
